@@ -1,0 +1,4 @@
+# Posted carousels (date | topic area | title)
+2026-12-16 | Mobile tips | फ़ोन की बैटरी बचाने की 5 settings
+2026-12-17 | TallyPrime | 15 shortcuts
+2026-12-17 | English grammar | 5 गलत English sentences
