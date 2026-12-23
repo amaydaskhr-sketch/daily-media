@@ -38,7 +38,7 @@ input{flex:1;min-width:0;border:0;outline:0;font:inherit}form button{width:44px;
 @media (prefers-reduced-motion:reduce){.tr{animation:none}.mq{overflow-x:auto}.tr ul+ul{display:none}}
 .hero{position:relative;overflow:hidden;isolation:isolate}
 .hero>:not(canvas){position:relative;z-index:1}
-.hero>canvas{z-index:0!important;opacity:.55}
+.hero>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.8}
 </style></head><body><div class="bar"><b>&gt;&gt;</b> <span class="hi" lang="hi">हर दिन सुबह 10 से शाम 7 बजे तक खुला</span><span class="en" lang="en">Open every day, 10 AM to 7 PM</span><span class="or" lang="or">ପ୍ରତିଦିନ ସକାଳ 10ରୁ ସନ୍ଧ୍ୟା 7ଟା ଖୋଲା</span><a href="#visit"><span class="hi" lang="hi">दुकान पर आएँ</span><span class="en" lang="en">Visit the shop</span><span class="or" lang="or">ଦୋକାନକୁ ଆସନ୍ତୁ</span></a></div>
 <header><div class="in wrap"><img src="logo.png" alt="Bhawani Shankar Das"><a class="pill" href="#web"><span class="hi" lang="hi">सेवाएँ</span><span class="en" lang="en">Services</span><span class="or" lang="or">ସେବା</span></a><a class="pill ai" href="https://wa.me/916264462478">💬 WhatsApp</a>
 <details><summary aria-label="Menu">☰</summary><nav><a href="#web"><span class="hi" lang="hi">डिजिटल सेवाएँ</span><span class="en" lang="en">Digital services</span><span class="or" lang="or">ଡିଜିଟାଲ ସେବା</span></a><a href="#shop"><span class="hi" lang="hi">दुकान की सेवाएँ</span><span class="en" lang="en">Shop services</span><span class="or" lang="or">ଦୋକାନ ସେବା</span></a><a href="#about"><span class="hi" lang="hi">मेरे बारे में</span><span class="en" lang="en">About me</span><span class="or" lang="or">ମୋ ବିଷୟରେ</span></a><a href="#visit"><span class="hi" lang="hi">संपर्क करें</span><span class="en" lang="en">Visit or message</span><span class="or" lang="or">ଯୋଗାଯୋଗ କରନ୍ତୁ</span></a><div class="lang"><button data-set="hi">अ</button><button data-set="en">A</button><button data-set="or">ଅ</button></div></nav></details></div></header>
@@ -57,9 +57,18 @@ d.onclick=e=>{if(e.target.dataset.set)set(e.target.dataset.set);if(e.target.clos
 let L='hi';try{const s=localStorage.getItem('l');if(s in P)L=s}catch(e){}set(L);
 const W=[["All in One Solution Point", "Tally Data Entry", "GST Filing", "Income Tax Return", "Website Design", "School Website", "NGO Website", "Business Website", "Programming", "Customized Website", "Android Application", "Human Resource Website", "E-Commerce Website", "DTP Work", "Typing Work: Odia, Hindi, English", "Social Media Management", "WhatsApp Business Automation", "Business Registration", "Label Design", "Logo Design", "Form Filling", "Legal Heir Certificate", "Caste / Resident / Income Certificate", "Udyam Registration", "PMEGP Loan Application", "EPFO Employer & Employee Work", "AI Training", "Desktop Application Design", "Excel Work", "Big Data", "Digital Survey Database Design", "Govt. Website Design"], ["ଗୋଟିଏ ଜାଗାରେ ସବୁ ସମାଧାନ", "Tally ଡାଟା ଏଣ୍ଟ୍ରି", "GST ଫାଇଲିଂ", "ଆୟକର ରିଟର୍ଣ୍ଣ", "ୱେବସାଇଟ ଡିଜାଇନ", "ସ୍କୁଲ ୱେବସାଇଟ", "NGO ୱେବସାଇଟ", "ବ୍ୟବସାୟ ୱେବସାଇଟ", "ପ୍ରୋଗ୍ରାମିଂ", "କଷ୍ଟମାଇଜ୍ଡ ୱେବସାଇଟ", "ଆଣ୍ଡ୍ରଏଡ ଆପ", "ମାନବ ସମ୍ବଳ ୱେବସାଇଟ", "ଇ-କମର୍ସ ୱେବସାଇଟ", "DTP କାମ", "ଟାଇପିଂ: ଓଡ଼ିଆ, ହିନ୍ଦୀ, ଇଂରାଜୀ", "ସୋସିଆଲ ମିଡିଆ ପରିଚାଳନା", "WhatsApp Business ଅଟୋମେସନ", "ବ୍ୟବସାୟ ପଞ୍ଜୀକରଣ", "ଲେବଲ ଡିଜାଇନ", "ଲୋଗୋ ଡିଜାଇନ", "ଫର୍ମ ପୂରଣ", "ଉତ୍ତରାଧିକାରୀ ପ୍ରମାଣପତ୍ର", "ଜାତି / ବାସସ୍ଥାନ / ଆୟ ପ୍ରମାଣପତ୍ର", "ଉଦ୍ୟମ ପଞ୍ଜୀକରଣ", "PMEGP ଋଣ ଆବେଦନ", "EPFO ନିଯୁକ୍ତିଦାତା ଓ କର୍ମଚାରୀ କାମ", "AI ତାଲିମ", "ଡେସ୍କଟପ ଆପ ଡିଜାଇନ", "Excel କାମ", "ବିଗ ଡାଟା", "ଡିଜିଟାଲ ସର୍ଭେ ଡାଟାବେସ ଡିଜାଇନ", "ସରକାରୀ ୱେବସାଇଟ ଡିଜାଇନ"]],el=document.getElementById('typed'),seg=w=>window.Intl&&Intl.Segmenter?Array.from(new Intl.Segmenter().segment(w),s=>s.segment):Array.from(w);
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let k=0,n=0,dir=1;(function step(){const list=W[r.dataset.l==='or'?1:0],g=seg(list[k%list.length]);n=Math.max(0,Math.min(n+dir,g.length));el.textContent=g.slice(0,n).join('');let t=dir>0?70:35;if(dir>0&&n===g.length){dir=-1;t=1300}else if(dir<0&&n===0){dir=1;k=(k+1)%list.length;t=250}setTimeout(step,t)})()}
-document.querySelector('form').onsubmit=e=>{e.preventDefault();const q=i.value.trim();window.open('https://wa.me/916264462478'+(q?'?text='+encodeURIComponent(q):''),'_blank','noopener')};</script><script>(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.connection&&navigator.connection.saveData))return;
-const load=u=>new Promise((ok,no)=>{const t=document.createElement('script');t.src=u;t.onload=ok;t.onerror=no;document.head.appendChild(t)});
-addEventListener('load',()=>load('https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js')
-.then(()=>load('https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.net.min.js'))
-.then(()=>VANTA.NET({el:'.hero',mouseControls:true,touchControls:true,gyroControls:false,minHeight:200,minWidth:200,scale:1,scaleMobile:1,color:0x9f7bff,backgroundColor:0x1d1145,backgroundAlpha:0,points:9,maxDistance:21,spacing:17,showDots:true}))
-.catch(()=>{}))})();</script></body></html>
+document.querySelector('form').onsubmit=e=>{e.preventDefault();const q=i.value.trim();window.open('https://wa.me/916264462478'+(q?'?text='+encodeURIComponent(q):''),'_blank','noopener')};</script><script>(()=>{const h=document.querySelector('.hero'),c=document.createElement('canvas'),x=c.getContext('2d');
+c.setAttribute('aria-hidden','true');h.prepend(c);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,P=[],seen=true,m=null;
+function size(){const r=h.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(r.width===W&&r.height===H)return;W=r.width;H=r.height;
+c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+P=Array.from({length:Math.min(100,Math.round(W*H/3600))},()=>({x:Math.random()*W,y:Math.random()*H,u:(Math.random()-.5)*.8,v:(Math.random()-.5)*.8}));if(still)draw()}
+function link(p,q,max){const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<max){x.strokeStyle='rgba(190,165,255,'+(1-d/max)*.75+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
+function draw(){x.clearRect(0,0,W,H);x.lineWidth=1;x.fillStyle='rgba(215,200,255,.85)';
+P.forEach((p,i)=>{p.x+=p.u;p.y+=p.v;if(p.x<0||p.x>W)p.u*=-1;if(p.y<0||p.y>H)p.v*=-1;
+x.beginPath();x.arc(p.x,p.y,2,0,7);x.fill();for(let j=i+1;j<P.length;j++)link(p,P[j],100);if(m)link(p,m,130)})}
+new ResizeObserver(size).observe(h);size();
+h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect();m={x:e.clientX-r.left,y:e.clientY-r.top}});
+h.addEventListener('pointerleave',()=>m=null);h.addEventListener('pointerup',()=>m=null);
+if(!still){new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(h);
+(function f(){if(seen)draw();requestAnimationFrame(f)})()}})();</script></body></html>
