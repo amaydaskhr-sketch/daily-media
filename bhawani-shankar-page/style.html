@@ -47,6 +47,26 @@ h1>i{background:#ff4d8d!important;border-color:#ff4d8d!important}
 .hero>a{background:rgba(255,255,255,.72)!important;border-color:#e6d9c2!important;color:#23153c!important}
 .hero>div,.hero>div *,.hero>span{color:#23153c!important}
 #typed{background-image:linear-gradient(90deg,#e1306c,#c13584,#833ab4,#5851db)!important}
+img{max-width:100%}
+@media(min-width:700px){
+.wrap{max-width:720px}
+h1{font-size:2.6rem}
+.hero{padding:52px 32px 40px;border-radius:0 0 28px 28px;margin-bottom:16px}
+.hero~.c{margin-bottom:16px}
+}
+@media(min-width:1024px){
+.wrap{max-width:1140px}
+main.wrap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;padding:0 16px}
+main.wrap>*{margin:0!important;min-width:0}
+.hero{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-content:center;padding:64px 56px 48px;min-height:460px}
+.hero>h1{grid-column:1/-1;font-size:3.2rem;min-height:1.6em;margin:0}
+.hero>p,.hero>.stars{grid-column:1/-1}
+.hero>a{justify-content:center;margin:0}
+#web,#tax,#shop{grid-column:span 2}
+#about,#visit{grid-column:span 3}
+.logos{grid-column:1/-1}
+nav{right:calc(50% - 560px)}
+}
 </style></head><body><div class="bar"><b>&gt;&gt;</b> <span class="hi" lang="hi">हर दिन सुबह 10 से शाम 7 बजे तक खुला</span><span class="en" lang="en">Open every day, 10 AM to 7 PM</span><span class="or" lang="or">ପ୍ରତିଦିନ ସକାଳ 10ରୁ ସନ୍ଧ୍ୟା 7ଟା ଖୋଲା</span><a href="#visit"><span class="hi" lang="hi">दुकान पर आएँ</span><span class="en" lang="en">Visit the shop</span><span class="or" lang="or">ଦୋକାନକୁ ଆସନ୍ତୁ</span></a></div>
 <header><div class="in wrap"><img src="logo.png" alt="Bhawani Shankar Das"><a class="pill" href="#web"><span class="hi" lang="hi">सेवाएँ</span><span class="en" lang="en">Services</span><span class="or" lang="or">ସେବା</span></a><a class="pill ai" href="https://wa.me/916264462478">💬 WhatsApp</a>
 <details><summary aria-label="Menu">☰</summary><nav><a href="#web"><span class="hi" lang="hi">डिजिटल सेवाएँ</span><span class="en" lang="en">Digital services</span><span class="or" lang="or">ଡିଜିଟାଲ ସେବା</span></a><a href="#shop"><span class="hi" lang="hi">दुकान की सेवाएँ</span><span class="en" lang="en">Shop services</span><span class="or" lang="or">ଦୋକାନ ସେବା</span></a><a href="#about"><span class="hi" lang="hi">मेरे बारे में</span><span class="en" lang="en">About me</span><span class="or" lang="or">ମୋ ବିଷୟରେ</span></a><a href="#visit"><span class="hi" lang="hi">संपर्क करें</span><span class="en" lang="en">Visit or message</span><span class="or" lang="or">ଯୋଗାଯୋଗ କରନ୍ତୁ</span></a><div class="lang"><button data-set="hi">अ</button><button data-set="en">A</button><button data-set="or">ଅ</button></div></nav></details></div></header>
@@ -70,7 +90,7 @@ c.setAttribute('aria-hidden','true');h.prepend(c);
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,P=[],seen=true,m=null;
 function size(){const r=h.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(r.width===W&&r.height===H)return;W=r.width;H=r.height;
 c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
-P=Array.from({length:Math.min(100,Math.round(W*H/3600))},()=>({x:Math.random()*W,y:Math.random()*H,u:(Math.random()-.5)*.8,v:(Math.random()-.5)*.8}));if(still)draw()}
+P=Array.from({length:Math.min(160,Math.round(W*H/3600))},()=>({x:Math.random()*W,y:Math.random()*H,u:(Math.random()-.5)*.8,v:(Math.random()-.5)*.8}));if(still)draw()}
 function link(p,q,max){const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<max){x.strokeStyle='rgba(255,63,129,'+(1-d/max)*.9+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
 function draw(){x.clearRect(0,0,W,H);x.lineWidth=1;x.fillStyle='rgba(255,90,145,.95)';
 P.forEach((p,i)=>{p.x+=p.u;p.y+=p.v;if(p.x<0||p.x>W)p.u*=-1;if(p.y<0||p.y>H)p.v*=-1;
